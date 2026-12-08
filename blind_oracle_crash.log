@@ -1,0 +1,16 @@
+2026-10-25 23:46:34,637 [INFO] Starting index for file: C:/Users/hp/Downloads/keerthi resume..pdf
+2026-10-25 23:46:34,920 [DEBUG] Starting component System
+2026-10-25 23:46:34,920 [DEBUG] Starting component Posthog
+2026-10-25 23:46:34,983 [DEBUG] connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None
+2026-10-25 23:46:34,983 [DEBUG] connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001AD5F531F40>
+2026-10-25 23:46:34,988 [DEBUG] send_request_headers.started request=<Request [b'POST']>
+2026-10-25 23:46:34,988 [DEBUG] send_request_headers.complete
+2026-10-25 23:46:34,989 [DEBUG] send_request_body.started request=<Request [b'POST']>
+2026-10-25 23:46:34,989 [DEBUG] send_request_body.complete
+2026-10-25 23:46:34,989 [DEBUG] receive_response_headers.started request=<Request [b'POST']>
+2026-10-25 23:46:35,466 [DEBUG] receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Sun, 25 Oct 2026 18:16:35 GMT'), (b'Transfer-Encoding', b'chunked')])
+2026-10-25 23:46:35,466 [INFO] HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-10-25 23:46:35,467 [DEBUG] receive_response_body.started request=<Request [b'POST']>
+2026-10-25 23:46:35,467 [DEBUG] receive_response_body.complete
+2026-10-25 23:46:35,467 [DEBUG] response_closed.started
+2026-10-25 23:46:35,467 [DEBUG] response_closed.complete
